@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hinge-votes"
+version = "1.0.0"
+description = "Exact release decisions under shared evaluation disputes"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Xoniademi"}]
+dependencies = []
+
+[project.scripts]
+hinge-votes = "hinge_votes.__main__:main"
+
+[tool.setuptools]
+packages = ["hinge_votes"]
