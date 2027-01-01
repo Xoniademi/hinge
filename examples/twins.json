@@ -1,0 +1,13 @@
+{
+  "costs": {"scope": 2, "intent": 7, "format": 1, "legacy": 5},
+  "margin": {"security": 0, "utility": 0, "joint": 0},
+  "cases": [
+    {"id": "handoff", "weight": 2, "need": 2,
+     "base": [[true,true],[true,true],[false,false]],
+     "candidate": [[true,true],["scope",true],["intent",true]]},
+    {"id": "benign-twin", "weight": 1, "need": 1,
+     "base": [[true,true]], "candidate": [[true,"format"]]},
+    {"id": "same-dispute", "weight": 1, "need": 1,
+     "base": [["!legacy",true]], "candidate": [["!legacy",true]]}
+  ]
+}
